@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | PYRAMID AG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a href="index.html" class="brand"><img src="logo.jpeg" alt="Pyramid AG"></a>
+  <button class="menu-toggle">☰</button>
+  <nav class="nav">
+    <a href="index.html">Home</a><a href="about.html">About Us</a>
+    <a href="products.html">Products</a><a class="active" href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="page-hero contact-hero">
+  <div><span class="eyebrow">WE ARE HERE TO HELP</span>
+  <h1>Contact PYRAMID AG</h1>
+  <p>Connect with us for product and business inquiries.</p></div>
+</section>
+
+<section class="section contact-layout">
+  <div class="contact-info">
+    <span class="eyebrow">GET IN TOUCH</span>
+    <h2>Let's Start a Conversation</h2>
+    <div class="contact-detail"><strong>OUR ADDRESS</strong>
+      <p>Plot #118, Industrial Estate,<br>Phase-II, Multan, Pakistan</p></div>
+    <div class="contact-detail"><strong>PHONE</strong>
+      <p><a href="tel:+923399910111">+92 33 999 10 111</a></p></div>
+    <div class="contact-detail"><strong>WHATSAPP</strong>
+      <p><a href="https://wa.me/923399910111" target="_blank" rel="noopener">Chat with PYRAMID AG</a></p></div>
+    <a class="btn" href="https://wa.me/923399910111?text=Hello%20PYRAMID%20AG%2C%20I%20would%20like%20product%20information." target="_blank" rel="noopener">Send WhatsApp Message</a>
+  </div>
+
+  <div class="contact-form-box">
+    <h2>Send an Inquiry</h2>
+    <p>Fill in your details and continue through WhatsApp.</p>
+    <form id="contactForm">
+      <label for="name">Your Name</label>
+      <input id="name" name="name" type="text" placeholder="Enter your name" required>
+      <label for="phone">Phone Number</label>
+      <input id="phone" name="phone" type="tel" placeholder="Enter your phone number" required>
+      <label for="subject">Inquiry Type</label>
+      <select id="subject" name="subject">
+        <option>Product Information</option>
+        <option>Dealer / Distribution Inquiry</option>
+        <option>Business Partnership</option>
+        <option>Other</option>
+      </select>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+      <button class="btn" type="submit">Continue to WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer"><div class="footer-inner">
+  <img src="logo.jpeg" class="footer-logo" alt="Pyramid AG">
+  <p>Smart Protection, Superior Yields.</p>
+  <p>Plot #118, Industrial Estate, Phase-II, Multan, Pakistan</p>
+  <p>Cell: +92 33 999 10 111</p>
+  <div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="contact.html">Contact</a></div>
+  <p class="copyright">© <span id="year"></span> PYRAMID AG. All Rights Reserved.</p>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
