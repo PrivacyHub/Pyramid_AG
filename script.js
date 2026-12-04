@@ -1,28 +1,64 @@
 
-const toggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('.nav');
+// Mobile navigation
+const menuButton = document.querySelector('.menu-toggle');
+const navigation = document.querySelector('.nav');
 
-// Mobile navigation menu
-toggle.addEventListener('click', () => {
-  const isOpen = nav.classList.toggle('open');
+if (menuButton && navigation) {
+  menuButton.setAttribute('aria-expanded', 'false');
 
-  toggle.setAttribute('aria-expanded', String(isOpen));
+  menuButton.addEventListener('click', () => {
+    const opened = navigation.classList.toggle('open');
 
-  toggle.setAttribute(
-    'aria-label',
-    isOpen ? 'Close navigation' : 'Open navigation'
-  );
-});
-
-// Close navigation after clicking a menu link
-document.querySelectorAll('.nav a').forEach((link) => {
-  link.addEventListener('click', () => {
-    nav.classList.remove('open');
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Open navigation');
+    menuButton.setAttribute('aria-expanded', String(opened));
+    menuButton.setAttribute(
+      'aria-label',
+      opened ? 'Close menu' : 'Open menu'
+    );
   });
-});
 
-// Automatically update copyright year
-document.getElementById('year').textContent =
-  new Date().getFullYear();
+  navigation.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navigation.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
+
+// Automatic copyright year
+const yearElement = document.getElementById('year');
+
+if (yearElement) {
+  yearElement.textContent = new Date().getFullYear();
+}
+
+// Contact form: open WhatsApp with the inquiry
+const contactForm = document.getElementById('contactForm');
+
+if (contactForm) {
+  contactForm.addEventListener('submit', function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const subject = document.getElementById('subject').value;
+    const message = document.getElementById('message').value.trim();
+
+    if (!name || !phone || !message) {
+      alert('Please complete all required fields.');
+      return;
+    }
+
+    const whatsappMessage =
+      `Hello PYRAMID AG,\n\n` +
+      `Name: ${name}\n` +
+      `Phone: ${phone}\n` +
+      `Inquiry: ${subject}\n` +
+      `Message: ${message}`;
+
+    const whatsappURL =
+      'https://wa.me/923399910111?text=' +
+      encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, '_blank', 'noopener');
+  });
+}
