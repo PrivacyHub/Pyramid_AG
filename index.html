@@ -1,73 +1,127 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#173f32" />
-  <meta name="description" content="Pyramid AG Pakistan — smart agricultural technology, protected cultivation, greenhouse ecosystems and sustainable farming solutions in Multan." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PYRAMID AG Pakistan - Agricultural pesticides and crop protection solutions.">
   <title>PYRAMID AG | Smart Protection, Superior Yields</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="announcement"><span>Growing a smarter, more resilient agricultural future</span><a href="#contact">Talk to our team <span aria-hidden="true">↗</span></a></div>
-  <header class="site-header" id="top">
-    <a class="brand" href="#home" aria-label="Pyramid AG home">
-      <img src="logo1.jpeg" alt="Pyramid AG logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'" />
-      <span class="brand-fallback">PYRAMID<span>AG</span></span>
+
+<header class="header">
+  <a href="index.html" class="brand">
+    <img src="logo.jpeg" alt="Pyramid AG Logo">
+  </a>
+  <button class="menu-toggle" aria-label="Open menu">☰</button>
+  <nav class="nav">
+    <a class="active" href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">AGRICULTURAL CROP PROTECTION</span>
+    <h1>Protecting Crops.<br><span>Growing Futures.</span></h1>
+    <p>Smart agricultural solutions for stronger crops, healthier farms and a more productive Pakistan.</p>
+    <a href="products.html" class="btn">Explore Products</a>
+    <a href="about.html" class="btn btn-outline">Discover Pyramid AG</a>
+  </div>
+</section>
+
+<section class="intro section">
+  <span class="eyebrow">WELCOME TO PYRAMID AG</span>
+  <h2>Smart Protection, Superior Yields.</h2>
+  <p>
+    PYRAMID AG is an agricultural crop protection company based in
+    Multan, Pakistan. We aim to support the farming community through
+    quality-focused crop protection products and responsible agricultural
+    solutions.
+  </p>
+</section>
+
+<section class="section categories">
+  <div class="section-heading">
+    <span class="eyebrow">OUR PRODUCT RANGE</span>
+    <h2>Solutions for Every Growing Season</h2>
+    <p>Explore our main agricultural product categories.</p>
+  </div>
+
+  <div class="category-grid">
+    <a href="herbicides.html" class="category-card">
+      <div class="category-icon">🌱</div>
+      <h3>Herbicides</h3>
+      <p>Crop weed management solutions.</p>
+      <span>Explore Category →</span>
     </a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav" aria-label="Main navigation">
-      <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#solutions">Solutions</a><a href="#approach">Our approach</a><a href="#contact">Contact</a>
-      <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-image"></div><div class="hero-shade"></div>
-      <div class="hero-content wrap">
-        <p class="eyebrow light"><span></span> AGRICULTURE, ENGINEERED FOR TOMORROW</p>
-        <h1>Grow beyond<br><em>the ordinary.</em></h1>
-        <p class="hero-copy">Smart agricultural environments. Thoughtful engineering. Better possibilities for every growing season.</p>
-        <div class="hero-actions"><a class="button button-gold" href="#solutions">Explore our solutions <span>↗</span></a><a class="text-link light-link" href="#about">Discover Pyramid AG <span>→</span></a></div>
-      </div>
-      <div class="hero-bottom wrap"><span>BASED IN MULTAN, PAKISTAN</span><span>SMART PROTECTION. SUPERIOR YIELDS.</span></div>
-      <a class="scroll-cue" href="#about" aria-label="Scroll to about section">↓</a>
-    </section>
+    <a href="fungicides.html" class="category-card">
+      <div class="category-icon">🍃</div>
+      <h3>Fungicides</h3>
+      <p>Solutions for fungal disease management.</p>
+      <span>Explore Category →</span>
+    </a>
 
-    <section class="intro section-pad" id="about">
-      <div class="wrap intro-grid">
-        <div><p class="eyebrow"><span></span> WHO WE ARE</p><h2>Building a smarter<br><em>way to grow.</em></h2></div>
-        <div class="intro-copy"><p class="lead">Pyramid AG Pakistan is an agricultural technology company based in Multan, South Punjab.</p><p>We bring together structural engineering, renewable energy and digital automation to support modern protected cultivation. Our focus is on practical systems that help growers use resources more efficiently, manage growing environments and strengthen crop production.</p><a class="text-link" href="#contact">Get to know us <span>→</span></a></div>
-      </div>
-      <div class="wrap stats-row"><div><strong>01</strong><span>Engineering-led<br>thinking</span></div><div><strong>02</strong><span>Resource-smart<br>solutions</span></div><div><strong>03</strong><span>Grower-focused<br>support</span></div><div class="stats-note">Rooted in South Punjab.<br>Focused on what comes next.</div></div>
-    </section>
+    <a href="insecticides.html" class="category-card">
+      <div class="category-icon">🛡️</div>
+      <h3>Insecticides</h3>
+      <p>Products for insect pest management.</p>
+      <span>Explore Category →</span>
+    </a>
+  </div>
+</section>
 
-    <section class="solutions section-pad" id="solutions">
-      <div class="wrap"><div class="section-heading"><div><p class="eyebrow"><span></span> WHAT WE DO</p><h2>Technology that<br><em>works with nature.</em></h2></div><p>Integrated concepts designed to help create more controlled, efficient and resilient growing environments.</p></div>
-        <div class="solution-grid">
-          <article class="solution-card card-large"><div class="card-photo greenhouse-photo"></div><div class="card-content"><span class="card-number">01 / CULTIVATION</span><h3>Protected<br>cultivation</h3><p>Greenhouse concepts designed to support a more managed growing environment and help reduce exposure to external conditions.</p><a href="#contact" aria-label="Ask about protected cultivation">↗</a></div></article>
-          <article class="solution-card"><div class="card-photo solar-photo"></div><div class="card-content"><span class="card-number">02 / ENERGY</span><h3>Solar integration</h3><p>Explore renewable energy options for agricultural operations and connected growing systems.</p><a href="#contact" aria-label="Ask about solar integration">↗</a></div></article>
-          <article class="solution-card"><div class="card-photo automation-photo"></div><div class="card-content"><span class="card-number">03 / INTELLIGENCE</span><h3>Smart automation</h3><p>Digital monitoring and automation concepts that help growers make informed decisions.</p><a href="#contact" aria-label="Ask about smart automation">↗</a></div></article>
-          <article class="solution-card"><div class="card-photo safety-photo"></div><div class="card-content"><span class="card-number">04 / CROP CARE</span><h3>Crop safety &amp; biosecurity</h3><p>Considered growing practices and protective systems that put crop health and responsible production first.</p><a href="#contact" aria-label="Ask about crop safety">↗</a></div></article>
-        </div>
-        <p class="disclaimer">Solutions are planned according to site conditions, crop requirements and project scope. Contact our team to discuss technical feasibility.</p>
-      </div>
-    </section>
+<section class="feature-section">
+  <div class="feature-image"></div>
+  <div class="feature-content">
+    <span class="eyebrow">WHY PYRAMID AG</span>
+    <h2>Committed to Better Agriculture</h2>
+    <p>
+      We believe that agriculture deserves dependable products,
+      responsible practices and a strong commitment to quality.
+      Our goal is to build lasting relationships with farmers and
+      agricultural partners.
+    </p>
+    <a href="about.html" class="btn">Learn About Us</a>
+  </div>
+</section>
 
-    <section class="statement section-pad" id="approach"><div class="statement-image"></div><div class="statement-overlay"></div><div class="wrap statement-content"><p class="eyebrow light"><span></span> THE PYRAMID APPROACH</p><h2>Smarter systems.<br><em>Stronger growing.</em></h2><p>We believe the future of agriculture is built through connected thinking: sound structures, efficient resources and useful technology working together.</p><a class="button button-outline" href="#contact">Start a conversation <span>↗</span></a></div></section>
+<section class="section promise">
+  <span class="eyebrow">OUR COMMITMENT</span>
+  <h2>Growing Together for a Better Tomorrow</h2>
+  <div class="promise-grid">
+    <div><h3>01</h3><h4>Quality Focus</h4><p>We value product quality and responsible handling.</p></div>
+    <div><h3>02</h3><h4>Farmer Support</h4><p>We aim to build strong relationships with farming communities.</p></div>
+    <div><h3>03</h3><h4>Innovation</h4><p>We continuously look for better agricultural solutions.</p></div>
+  </div>
+</section>
 
-    <section class="principles section-pad"><div class="wrap"><div class="section-heading"><div><p class="eyebrow"><span></span> OUR COMMITMENT</p><h2>Designed around<br><em>what matters.</em></h2></div><p>Our work is guided by a practical commitment to responsible innovation and the needs of growers.</p></div><div class="principle-list"><article><span>01</span><div><h3>Resource efficiency</h3><p>Put water, energy and growing resources to thoughtful use.</p></div><b>↗</b></article><article><span>02</span><div><h3>Purposeful technology</h3><p>Choose tools and automation for the real problems they can help solve.</p></div><b>↗</b></article><article><span>03</span><div><h3>Crop-first thinking</h3><p>Keep crop requirements, growing conditions and safety at the centre.</p></div><b>↗</b></article><article><span>04</span><div><h3>Local understanding</h3><p>Build with the climate and agricultural context of Pakistan in mind.</p></div><b>↗</b></article></div></div></section>
+<section class="contact-banner">
+  <h2>Let's Grow Together</h2>
+  <p>Connect with PYRAMID AG for product information and business inquiries.</p>
+  <a href="contact.html" class="btn btn-light">Contact Our Team</a>
+</section>
 
-    <section class="vision section-pad"><div class="wrap vision-grid"><div><p class="eyebrow"><span></span> OUR VISION</p><h2>Turn climate<br>challenges into<br><em>opportunities.</em></h2></div><div class="vision-copy"><p class="lead">A more food-secure and sustainable future for Pakistan.</p><p>We aim to help transform agricultural challenges into opportunities through modern engineering and responsible technology, supporting productive farming while respecting the resources on which it depends.</p><div class="mission-box"><span>OUR MISSION</span><p>Deliver innovative protected-cultivation solutions that improve resource efficiency, help manage pest pressure and support better outcomes for Pakistani farmers.</p></div></div></div></section>
+<footer class="footer">
+  <div class="footer-inner">
+    <img src="logo.jpeg" alt="Pyramid AG" class="footer-logo">
+    <p>Smart Protection, Superior Yields.</p>
+    <p>Plot #118, Industrial Estate, Phase-II, Multan, Pakistan</p>
+    <p>Cell: +92 33 999 10 111</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p class="copyright">© <span id="year"></span> PYRAMID AG. All Rights Reserved.</p>
+  </div>
+</footer>
 
-    <section class="contact section-pad" id="contact"><div class="wrap contact-grid"><div><p class="eyebrow light"><span></span> LET'S CONNECT</p><h2>Let's grow<br><em>something better.</em></h2><p class="contact-intro">Have a project in mind or want to learn more about our agricultural solutions? We'd be glad to hear from you.</p><a class="button button-gold" href="https://wa.me/923399910111" target="_blank" rel="noopener">Chat on WhatsApp <span>↗</span></a></div><div class="contact-details"><div><span>VISIT US</span><p>Plot # 118, Industrial Estate,<br>Phase-II, Multan, Pakistan</p><a href="https://www.google.com/maps/search/?api=1&query=Plot%20118%20Industrial%20Estate%20Phase%20II%20Multan%20Pakistan" target="_blank" rel="noopener">Find our location ↗</a></div><div><span>CALL US</span><p><a href="tel:+923399910111">+92 339 991 0111</a></p><a href="https://wa.me/923399910111" target="_blank" rel="noopener">Message us on WhatsApp ↗</a></div><div><span>COMPANY</span><p>PYRAMID AG<br>Multan, South Punjab</p></div></div></div></section>
-  </main>
-
-  <footer class="footer"><div class="wrap footer-main"><a class="brand footer-brand" href="#home"><img src="logo1.jpeg" alt="Pyramid AG logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"/><span class="brand-fallback">PYRAMID<span>AG</span></span></a><p>Smart Protection,<br>Superior Yields.</p><a href="#top" class="back-top">BACK TO TOP ↑</a></div><div class="wrap footer-bottom"><span>© <span id="year"></span> PYRAMID AG. All rights reserved.</span><span>Built for a smarter growing future.</span></div></footer>
-  <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
